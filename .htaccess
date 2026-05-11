@@ -1,0 +1,13 @@
+AddDefaultCharset UTF-8
+
+#tp3:password
+# pour restreindre avec login et mdp
+AuthName "Accèes restreint"
+AuthType Basic
+AuthUserFile "/home/tim/public_html/etudiants/2015/larocquek/tp3/.htpasswd"
+AuthGroupFile /dev/null
+Require valid-user
+
+# permettre listage
+Options -Indexes
+

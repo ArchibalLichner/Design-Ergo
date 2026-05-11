@@ -1,0 +1,373 @@
+/* réinitialiser les marges de certaines balises */
+*{ 
+	margin:0; padding:0; 
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;		
+}
+
+body{
+	font-family: arial, sans-serif;
+	color:  #4b5360;
+	font-size: 100%;  /* Firefox : 16px; par défaut */
+}
+
+h1 {font-size: 200%; margin: 10px 0;}
+h2 { font-size: 150%; margin: 13px 0; }    
+h3 { font-size: 112.5; margin: 16px 0; }	
+h4 { font-size: 100%; margin: 18px 0;}
+
+p {margin: 16px 0;}
+
+/********************************************
+            CONTENEUR PRINCIPAL                
+*********************************************/
+#main-container {
+	position: relative;
+	width: 100%;
+	margin: 0 auto;
+}
+
+/********************************************
+            ENTÊTE / HEADER                
+*********************************************/
+header {
+	position: relative;
+	width: 100%;
+	height: 230px;
+	background: url(../images/diamond.jpg) no-repeat;
+	-webkit-background-size: cover;
+	-o-background-size: cover;
+	-moz-background-size: cover;
+	background-size: cover;
+}
+
+#banner {
+	position: relative;
+	width: 100%;
+	max-width: 1100px; 
+	margin: 0 auto;
+}
+
+#logo {
+	position: absolute;
+	top: 30px;
+	left: 10px;
+	background : url(../images/logo.png) no-repeat;
+	width: 275px;
+	height: 150px;
+	text-indent: -9999px;	
+}
+
+#logo a {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 275px;
+	height: 150px;
+}
+
+/********************************************
+          NAVIGATION PRINCIPALE           
+*********************************************/
+/* fait toute la largeur de la fenêtre */
+#nav-bar {
+	position: relative;
+	width: 100%;
+	height: 51px;
+	background-color: #e6e1cd;  /* beige pâle */
+}
+
+#menu-mobile {display: none;}
+
+#nav-principale label {
+	display: none;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+
+/* limité à 1100px */
+#nav-principale { 
+	position: relative;    
+	width: 100%;
+	max-width: 1100px; 
+	margin: 0 auto;
+	height: 51px;
+	background-color: #e6e1cd;   /* beige pâle */
+}
+
+#nav-principale ul {
+	list-style-type: none;
+	width: 100%;
+	max-width: 1100px; 
+	text-align: center;
+	
+	/*border: 1px solid red;*/ /* à supprimer */
+}
+
+#nav-principale li {
+	display: inline-block;
+	margin-left: 0;
+	width: 16.5%;   /* va servir pour le responsive */
+}
+
+#nav-principale li a {
+	display: block;
+	height: 51px;
+	line-height: 51px;
+	border-right: 1px solid #fff;
+	
+	color: #220e10; 	/* brun foncé */ 
+	font-weight: bold;
+	text-align: center;
+	
+	text-decoration: none;
+	outline: none;
+}
+
+#nav-principale li:last-child  a { border-right: none; }
+
+#nav-principale li a:hover {
+	background-color: #334c6a;  /* bleu */  
+	color: #fff;
+}
+
+#nav-principale li#actif { background-color: #334c6a; }  /* bleu */
+#nav-principale li#actif a {color: #fff;}
+
+/********** fin menu principal **********/
+
+/********************************************
+    CADRE - COLONNE GAUCHE - COLONNE DROITE           
+*********************************************/
+/* cadre qui englobe les 2 colonnes */
+#columns-wrapper { 
+	position: relative;
+	background-color: #fff;  /* blanc */ 
+	width: 100%;
+	max-width: 1100px;  
+	margin: 0 auto;
+	
+	display: -webkit-flex;
+	display: flex;
+	flex-direction: row;
+}
+
+/* colonne gauche */
+#main-content {
+	position: relative;
+	width: 75%;  /* trouver le % versus largeur du site */
+	background-color: #fff;
+
+	padding: 20px 25px;
+	border-right: 1px solid #ccc;
+}
+
+
+/* colonne droite  */
+aside#right-column {
+	width: 25%;   /* le reste du % */  
+	padding: 40px 10px;
+}
+
+
+/********************************************
+    CONTENU COLONNE PRINCIPALE GAUCHE           
+*********************************************/
+
+/************* Fil d'Ariane ******************/
+
+#fil-ariane {
+	margin: 2px;
+	padding: 10px 0px 20px 0px;
+	font-size: 13px;
+}
+
+#fil-ariane a {
+	color: #c45232;	/* orange foncé */
+}
+
+/******* Contenu de la colonne gauche **********/
+
+#main-content .sec-content {padding: 10px 0;}
+
+#main-content .sec-content p {
+	text-align: justify;
+	line-height: 1.5; 
+}
+
+
+#main-content ul li {
+	margin-left: 25px; 
+	line-height: 1.5;
+}
+
+#main-content .shadow {
+	/* 1er : décalage horizontal, 2e décalage vertical, 3e force du dégradé, 4e la couleur */
+	-moz-box-shadow: 7px 6px 25px #b8b6b8;
+    -webkit-box-shadow: 7px 6px 25px #b8b6b8;
+    box-shadow: 7px 6px 25px #b8b6b8;
+}
+
+.article-right, .article-left {
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: flex;
+	
+	-webkit-flex-direction: row;
+	-moz-flex-direction: row;
+	flex-direction: row;
+	
+	-webkit-align-items: center;
+	-moz-align-items: center;
+	align-items: center;
+	
+	margin-bottom: 20px;
+}
+
+.article-right aside, .article-left aside {
+	max-width: 100%;
+	height: auto;
+	text-align: center;
+}
+
+.article-left article {margin-right: 20px;}
+.article-right article {margin-left: 20px;}
+
+
+
+/* Haut de page */
+
+p.align-right {
+	margin-bottom: 20px;
+	font-size: 81.25%;
+	text-align: right;
+}
+
+p.align-right a {
+	color: #c45232;	/* orange foncé */
+	text-decoration : underline;
+	margin-right: 4px;		
+}
+
+p.align-right a:hover {
+	text-decoration : none;
+}
+
+
+
+/********************************************
+          CONTENU COLONNE DROITE          
+*********************************************/
+#right-column h3 { text-align: center; }
+
+#right-column img {
+	/* 1er : décalage horizontal, 2e décalage vertical, 3e force du dégradé, 4e la couleur */
+	-moz-box-shadow: 5px 4px 20px #b8b6b8;
+    -webkit-box-shadow: 5px 4px 20px #b8b6b8;
+    box-shadow: 5px 4px 20px #b8b6b8;
+}
+
+#right-column section {
+	text-align: center; 
+	margin-bottom: 45px;
+}
+
+
+
+/********************************************
+                PIED DE PAGE         
+*********************************************/
+/* pleine grandeur */
+footer {
+	clear: both;
+	background-color: #334c6a;	
+	height: auto;    
+}
+
+/* limité à 1150px */
+#pied-page {
+	position: relative;
+	width: 100%;
+	max-width: 1150px; 
+	margin: 0 auto; 
+}
+
+#nav-pied-page ul {
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: flex;
+	
+	-webkit-flex-direction: row;
+	-moz-flex-direction: row;
+	flex-direction: row;
+	
+	-webkit-justify-content: space-around;
+	-moz-justify-content: space-around;
+	justify-content: space-around;
+	
+	list-style-type: none;
+	color: #fff;
+	font-weight: bold;
+	font-size: 87.5%;
+	padding: 30px 0;
+	/*text-align: center;*/
+}
+
+#nav-pied-page a {
+	color: #fff;  
+	text-decoration: none;
+}
+
+#nav-pied-page a:hover {
+	color: #fdab3f;  /* #fdab3f; (orange) / #a49d93 (beige) / #eee000 (jaune) */
+	text-decoration: underline;
+}
+
+/**** fin du pied de page *****/
+
+/********** COPYRIGHT **********/
+div#copyright {
+	position: relative;
+	padding: 10px 0;
+	background-color: #f7f5e8;
+	color: #220e10;
+	line-height: 1.5;
+	font-size: 75%;  /* voir convertisseur px to percent */
+}
+
+#copyright p {
+	width: 100%;
+	max-width: 1100px; 
+	margin: 16px auto;  
+	text-align: center;
+}
+
+#copyright a {
+	color: #220e10; 
+	text-decoration: underline;
+	
+}
+
+#copyright a:hover {
+	text-decoration: none;
+}
+/**** fin du copyright et footer ****/
+
+
+/********************************************
+                LES CLASSES        
+*********************************************/
+.browserupgrade {
+	background: #F7F5E8;
+	color: #f00;
+	margin: 0;
+	padding: 20px 0;
+	text-align: center;	
+}
+
+ 
+
+

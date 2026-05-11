@@ -1,0 +1,133 @@
+/******************
+	MEDIA QUERIES
+*******************/
+
+/* seulement ce qui change */
+
+@media screen and (max-width: 900px) {
+	.article-right {
+		-webkit-flex-direction: column;
+		-moz-flex-direction: column;
+		flex-direction: column;
+	}
+	
+	.article-left {
+		-webkit-flex-direction: column-reverse;
+		-moz-flex-direction: column-reverse;
+		flex-direction: column-reverse;
+	}
+	
+	.article-right article, .article-left article {
+		width: 100%;
+		max-width: 100%;
+		text-align: justify;
+		margin: 0;
+	}
+}
+
+@media screen and (max-width: 800px) {
+	#columns-wrapper {
+		-webkit-flex-direction: column;
+		-moz-flex-direction: column;
+		flex-direction: column;
+	}
+	
+	#main-content {
+		width: 100%;
+	}
+	
+	aside#right-col {
+		margin: 0;
+		width: 100%;
+	}
+	
+	#right-col section {
+		float: left;
+		width: 50%;
+	}
+	
+	.visible {display: block;}
+	
+}
+
+@media screen and (max-width: 750px) {
+
+	#nav-principale {
+		float: left;
+		height: auto;
+		width: 100%
+	}
+	
+	#nav-principale ul {margin-top: 51px;}
+	
+	#nav-principale ul li {
+		display: block;
+		width: 50%;
+	}
+	
+	input#menu-mobile:not(:checked) + ul {width: 0;}
+	input#menu-mobile:checked + ul li {display: inline-block;}
+	input#menu-mobile:not(:checked) + ul li {display: none !important;}
+	
+	#nav-principale ul + label {display: block;}
+	#nav-principale ul + label:hover {cursor: pointer;}
+	
+	#nav-principale ul li a,
+	#nav-principale ul li a:visited {
+		border-bottom: 1px solid #fff;
+		margin: 0;
+	}
+	
+	#nav-principale ul li:nth-child(2) a,
+	#nav-principale ul li:nth-child(4) a,
+	#nav-principale ul li:nth-child(6) a {
+		border-right: none;
+	}
+	
+	#right-col section {
+		float: none;
+		width: 100%;
+	}
+	
+	footer #nav-pied-page ul {
+		-webkit-flex-direction: column;
+		-moz-flex-direction: column;
+		flex-direction: column;
+		-webkit-justify-content: center;
+		-moz-justify-content: center;
+		justify-content: center;
+		-wbekit-align-items: center;
+		-moz-align-items: center;
+		align-items: center;
+		
+		line-height: 2.3;
+	}	
+}
+
+@media screen and (max-width: 399px) {
+	#info h2 {font-size: 125%;}
+	
+	input#menu-mobile:checked + ul li {
+		width: 100%;
+		height: auto;
+		font-size: 100%;
+	}
+	
+	#nav-principale ul li a {border-right: none;}
+		
+	.article-left img { max-width: 95%; }
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
